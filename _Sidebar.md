@@ -1,5 +1,5 @@
 **[Documentation](Documentation)**
-* [Getting started](GettingStarted)
+* [Getting started](Getting Started)
 * [Dependencies](Dependencies)
 * [Installation](Installation)
 * [Get production-ready](Deploying)
