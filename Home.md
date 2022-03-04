@@ -1,7 +1,7 @@
 Welcome to the uds-dotnet-mvc wiki!
 
 ### Documentation
-* Getting started
+* [Getting started](Getting-started)
 * Dependencies
 * Installation
 * Get production-ready
